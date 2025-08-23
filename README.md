@@ -24,6 +24,7 @@ It helps track lab usage, manage bookings, and maintain smooth workflow for educ
 ---
 
 ## Installation Instructions
+
 1. Clone the repository:
 
 ```bash
