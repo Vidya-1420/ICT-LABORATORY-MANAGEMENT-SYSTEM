@@ -31,44 +31,26 @@ git clone https://github.com/Vidya-1420/ICT-LABORATORY-MANAGEMENT-SYSTEM.git
 cd ICT-LABORATORY-MANAGEMENT-SYSTEM
 
 
-Install dependencies:
-
-# If using Python
-pip install -r requirements.txt
-
-# If using Node.js
-npm install
 
 
-Set up the database:
+# steps need to follow
 
-For XAMPP (MySQL):
+Move the project folder to your htdocs directory in XAMPP.
 
-Start Apache and MySQL.
+Start Apache and MySQL via XAMPP Control Panel.
 
-Create a database lab_management.
-
-Import database.sql from the repository.
-
-Run the application:
-
-# For Python (Flask/Django)
-python app.py
-
-# For Node.js
-npm start
-
+Open your browser and go to:
 
 Access the application:
 
 Open your browser and go to: http://localhost:5000 (Python) or http://localhost:3000 (Node.js)
 
-Author
+# Author
 
 Vidya-1420
-GitHub Profile
+GitHub Profile[github.com/Vidya-1420]
 
-Future Improvements
+# Future Improvements
 
 Add advanced user roles (Admin, Lab Assistant, Student)
 
