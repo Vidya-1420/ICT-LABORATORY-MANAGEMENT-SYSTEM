@@ -23,32 +23,57 @@ It helps track lab usage, manage bookings, and maintain smooth workflow for educ
 
 ---
 
-## Installation Instructions
+Installation
 
-1. Clone the repository:
+Clone the repository:
 
-```bash
 git clone https://github.com/Vidya-1420/ICT-LABORATORY-MANAGEMENT-SYSTEM.git
+cd ICT-LABORATORY-MANAGEMENT-SYSTEM
 
-2.Move the project folder to your htdocs directory in XAMPP.
 
-3.Start Apache and MySQL via XAMPP Control Panel.
+Install dependencies:
 
-4.Open your browser and go to:
-http://localhost/ICT-LABORATORY-MANAGEMENT-SYSTEM/
+# If using Python
+pip install -r requirements.txt
 
-5.Import the database if any .sql file is provided (e.g., lms19.sql) via phpMyAdmin.
+# If using Node.js
+npm install
 
----
 
-## Author
-**Vidya-1420**  
-[GitHub Profile](https://github.com/Vidya-1420)
+Set up the database:
 
----
+For XAMPP (MySQL):
 
-## Future Improvements
-- Add advanced user roles (Admin, Lab Assistant, Student)
-- Implement automated email notifications for bookings
-- Improve UI/UX with modern frameworks (Bootstrap/React)
-- Add logging and analytics for lab usage
+Start Apache and MySQL.
+
+Create a database lab_management.
+
+Import database.sql from the repository.
+
+Run the application:
+
+# For Python (Flask/Django)
+python app.py
+
+# For Node.js
+npm start
+
+
+Access the application:
+
+Open your browser and go to: http://localhost:5000 (Python) or http://localhost:3000 (Node.js)
+
+Author
+
+Vidya-1420
+GitHub Profile
+
+Future Improvements
+
+Add advanced user roles (Admin, Lab Assistant, Student)
+
+Implement automated email notifications for bookings
+
+Improve UI/UX with modern frameworks (Bootstrap/React)
+
+Add logging and analytics for lab usage
