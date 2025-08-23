@@ -28,3 +28,32 @@ It helps track lab usage, manage bookings, and maintain smooth workflow for educ
 
 ```bash
 git clone https://github.com/Vidya-1420/ICT-LABORATORY-MANAGEMENT-SYSTEM.git
+
+2.Move the project folder to your htdocs directory in XAMPP.
+
+3.Start Apache and MySQL via XAMPP Control Panel.
+
+4.Open your browser and go to:
+http://localhost/ICT-LABORATORY-MANAGEMENT-SYSTEM/
+
+5.Import the database if any .sql file is provided (e.g., lms19.sql) via phpMyAdmin.
+
+Author
+
+Vidya-1420
+GitHub Profile
+
+Future Improvements
+
+-->Add advanced user roles (Admin, Lab Assistant, Student)
+
+-->Implement automated email notifications for bookings
+
+-->Improve UI/UX with modern frameworks (Bootstrap/React)
+
+-->Add logging and analytics for lab usage
+
+
+---
+
+
