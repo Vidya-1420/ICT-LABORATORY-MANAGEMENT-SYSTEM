@@ -39,22 +39,16 @@ http://localhost/ICT-LABORATORY-MANAGEMENT-SYSTEM/
 
 5.Import the database if any .sql file is provided (e.g., lms19.sql) via phpMyAdmin.
 
-Author
+---
 
-Vidya-1420
-GitHub Profile
-
-Future Improvements
-
--->Add advanced user roles (Admin, Lab Assistant, Student)
-
--->Implement automated email notifications for bookings
-
--->Improve UI/UX with modern frameworks (Bootstrap/React)
-
--->Add logging and analytics for lab usage
-
+## Author
+**Vidya-1420**  
+[GitHub Profile](https://github.com/Vidya-1420)
 
 ---
 
-
+## Future Improvements
+- Add advanced user roles (Admin, Lab Assistant, Student)
+- Implement automated email notifications for bookings
+- Improve UI/UX with modern frameworks (Bootstrap/React)
+- Add logging and analytics for lab usage
